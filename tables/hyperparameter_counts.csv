@@ -1,0 +1,13 @@
+model,hyperparameter,value,times_selected
+LR,C,0.01,3
+LR,C,10.0,74
+LR,C,10000.0,23
+SVM,C,1.0,3
+SVM,C,10.0,51
+SVM,C,100.0,46
+SVM,gamma,0.001,22
+SVM,gamma,0.003,49
+SVM,gamma,0.01,29
+LightGBM,learning_rate,0.1,29
+LightGBM,learning_rate,0.3,71
+LightGBM,learning_rate,1.0,0
