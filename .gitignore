@@ -1,0 +1,13 @@
+# Data: raw UCI files and the generated feature tables (~340 MB) are not versioned
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
